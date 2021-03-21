@@ -4,6 +4,8 @@ Dynamic Simulation is a automatized toggling of entity simulation based on dista
 
 **CAUTION:** Entities with enabled dynamic simulation won't move or interact in any way unless there is a wake-enabled entity in their activation zone.
 
+Players are wake-enabled entities by default.
+
 ## Module
 
 Module has two types of use. It can be dropped on the ground or placed on an entity.
@@ -30,7 +32,7 @@ _Module can be placed on any object_
 *   Module will determine the type of supplied object
     *   _if vehicle or object:_
         *   Toggle dynamic simulation only for the vehicle/object (not it's crew)
-    *   _if unit:_ 
+    *   _if unit:_
         *   Toggle dynamic simulation for the entire group
 
 ## Context menu
