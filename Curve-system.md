@@ -1,5 +1,7 @@
 > ## **UNTESTED LOGIC - MAY NOT BE FUNCTIONAL**
 
+> ## WORK-IN-PROGRESS
+
 Curve system is an experimental QOL element. It offers the possibility of creating bezier curves to be used by object interpolation or camera cutscene.
 
 ## Module: Create curve
